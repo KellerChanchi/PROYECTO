@@ -1,0 +1,10 @@
+inventario-puerto-asis/
+├── README.md
+├── package.json
+├── .gitignore
+├── public/
+│   └── index.html
+└── src/
+    ├── App.jsx (el código del artifact)
+    ├── index.js
+    └── index.css
