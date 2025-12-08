@@ -1,0 +1,22 @@
+{
+  "name": "inventario-puerto-asis",
+  "version": "1.0.0",
+  "description": "Sistema de inventario para microempresas",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.263.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  }
+}
+```
+
+### 4️⃣ **.gitignore:**
+```
+node_modules/
+build/
+.DS_Store
+.env
